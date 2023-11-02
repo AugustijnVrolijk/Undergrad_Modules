@@ -1,0 +1,11 @@
+(*Using the notation on Reus’s book, write an extended WHILE procedure “checkeven” that
+checks if a natural number M is even or not. Return true if it is even. Assume M>0.*)
+
+checkeven read P {
+    M := hd P
+    N := hd tl P
+    while N {
+        M := tl M
+        N := tl N 
+    }
+} write M

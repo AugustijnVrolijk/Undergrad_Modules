@@ -1,0 +1,11 @@
+(*Using the notation on Reus’s book, write an extended WHILE procedure “sub” that performs subtraction M − N, where M is the first natural number and N is the second one.
+if N is greater than M, returns 0. We assume the natural numbers include 0.*)
+
+read sub P {
+    M := hd P
+    N := hd tl P
+    while N {
+        M := tl M
+        N := tl N 
+    }
+} write M
