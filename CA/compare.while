@@ -11,6 +11,7 @@ compare read P {
         N := tl N 
     }
     while N {
+        N := tl N
         Y := false
     }
 } write Y
