@@ -2,10 +2,10 @@
 if N is greater than M, returns 0. We assume the natural numbers include 0.*)
 
 sub read P {
-    M := hd P
-    N := hd tl P
+    M := hd P;
+    N := hd tl P;
     while N {
-        M := tl M
+        M := tl M;
         N := tl N 
     }
 } write M
