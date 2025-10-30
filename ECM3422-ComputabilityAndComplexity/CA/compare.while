@@ -1,0 +1,27 @@
+(*Using the notation on Reus’s book, write an extended WHILE procedure “compare” that
+finds out if the first natural number M is greater or equal to the second natural number
+N or not. If so, the program returns true. We assume the natural numbers include 0.*)
+
+compare read P {
+    M := hd P;
+    N := hd tl P;
+    Y := true;
+    while M {
+        M := tl M;
+        N := tl N
+    };
+    if N {
+        Y := false
+    }
+} write Y
+
+equality read P {
+    M := hd p 
+    N := tl p
+    Y := false
+    while <compare cons M N> {
+        while <compare cons N M> {
+            Y := true
+        }
+    }
+} write Y
